@@ -19,8 +19,8 @@ jobs:
           python3 << 'PY'
           import json, urllib.request
           urls = [
-            "https://raw.githubusercontent.com/ShadowstarIO/LightsOn/main/repo.json",
-            "https://raw.githubusercontent.com/ShadowstarIO/Starflow/star/repo.json",
+            "https://raw.githubusercontent.com/ShadowstarTech/LightsOn/on/repo.json",
+            "https://raw.githubusercontent.com/ShadowstarTech/Starflow/star/repo.json",
           ]
           # Entries already listed, kept when their source can't be reached.
           current = {e.get("InternalName"): e for e in json.load(open("repo.json", encoding="utf-8"))}
