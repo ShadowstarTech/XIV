@@ -64,8 +64,8 @@ These are toolbar plugins, not Dalamud plugins. In Umbra: **Settings → Plugins
 
 | Plugin | What | Owner | Repository |
 | --- | --- | --- | --- |
-| **Candybars** | One bar per person. Stack them into a party, target, or raid HUD. | `ShadowstarIO` | `Umbra.Candybars` |
-| **Horizon** | One compass strip: heading, map icons, world markers, weather, and distance. | `ShadowstarIO` | `Umbra.Horizon` |
+| **Candybars** | One bar per person. Stack them into a party, target, or raid HUD. | `XozaShadow` | `Umbra.Candybars` |
+| **Horizon** | One compass strip: heading, map icons, world markers, weather, and distance. | `XozaShadow` | `Umbra.Horizon` |
 
 - [Candybars](https://github.com/XozaShadow/Umbra.Candybars)
 - [Horizon](https://github.com/XozaShadow/Umbra.Horizon)
