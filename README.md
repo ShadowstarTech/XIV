@@ -7,7 +7,7 @@
 <p align="center">
   <img alt="Dalamud plugins: 2" src="https://img.shields.io/badge/Dalamud-2%20plugins-4a6fd8?style=flat-square">
   <img alt="Umbra plugins: 2" src="https://img.shields.io/badge/Umbra-2%20plugins-2bb3b0?style=flat-square">
-  <a href="https://github.com/ShadowstarIO/xiv/actions/workflows/sync.yml"><img alt="Catalog sync" src="https://img.shields.io/github/actions/workflow/status/ShadowstarIO/xiv/sync.yml?style=flat-square&label=catalog%20sync"></a>
+  <a href="https://github.com/ShadowstarTech/xiv/actions/workflows/sync.yml"><img alt="Catalog sync" src="https://img.shields.io/github/actions/workflow/status/ShadowstarTech/xiv/sync.yml?style=flat-square&label=catalog%20sync"></a>
 </p>
 
 <p align="center">
@@ -15,28 +15,28 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ShadowstarIO/LightsOn"><img src="https://raw.githubusercontent.com/ShadowstarIO/LightsOn/main/images/icon.png" width="64" alt="LightsOn"></a>&nbsp;
-  <a href="https://github.com/ShadowstarIO/Starflow"><img src="https://raw.githubusercontent.com/ShadowstarIO/Starflow/star/images/icon.png" width="64" alt="Starflow"></a>&nbsp;
-  <a href="https://github.com/ShadowstarIO/Umbra.Candybars"><img src="https://raw.githubusercontent.com/ShadowstarIO/Umbra.Candybars/main/images/icon.png" width="64" alt="Candybars"></a>&nbsp;
-  <a href="https://github.com/ShadowstarIO/Umbra.Horizon"><img src="https://raw.githubusercontent.com/ShadowstarIO/Umbra.Horizon/main/images/icon.png" width="64" alt="Horizon"></a>
+  <a href="https://github.com/ShadowstarTech/LightsOn"><img src="https://raw.githubusercontent.com/ShadowstarTech/LightsOn/main/images/icon.png" width="64" alt="LightsOn"></a>&nbsp;
+  <a href="https://github.com/ShadowstarTech/Starflow"><img src="https://raw.githubusercontent.com/ShadowstarTech/Starflow/star/images/icon.png" width="64" alt="Starflow"></a>&nbsp;
+  <a href="https://github.com/XozaShadow/Umbra.Candybars"><img src="https://raw.githubusercontent.com/XozaShadow/Umbra.Candybars/main/images/icon.png" width="64" alt="Candybars"></a>&nbsp;
+  <a href="https://github.com/XozaShadow/Umbra.Horizon"><img src="https://raw.githubusercontent.com/XozaShadow/Umbra.Horizon/main/images/icon.png" width="64" alt="Horizon"></a>
 </p>
 
 <p align="center">
   <a href="#dalamud"><b>Dalamud plugins</b></a> ·
   <a href="#umbra">Umbra plugins</a> ·
-  <a href="https://shadowstar.io">shadowstar.io</a>
+  <a href="https://shadowstar.tech">shadowstar.tech</a>
 </p>
 
 ---
 
-Plugin list for [Shadowstar](https://shadowstar.io) FFXIV plugins. Dalamud plugins install from `repo.json`. Umbra plugins install from their own GitHub releases. Source stays in each plugin repo.
+Plugin list for [Shadowstar](https://shadowstar.tech) FFXIV plugins. Dalamud plugins install from `repo.json`. Umbra plugins install from their own GitHub releases. Source stays in each plugin repo.
 
 ## Dalamud
 
 In game: `/xlsettings` → **Experimental** → **Custom Plugin Repositories**, add:
 
 ```
-https://raw.githubusercontent.com/ShadowstarIO/XIV/main/repo.json
+https://raw.githubusercontent.com/ShadowstarTech/XIV/main/repo.json
 ```
 
 Save, then `/xlplugins`. Search **LightsOn** or **Starflow**. Starflow is testing only for now, so turn on testing builds in the plugin installer to see it.
@@ -47,8 +47,8 @@ The old `XozaShadow/XIV` URL still redirects. Use this one going forward.
 
 | Plugin | What | Source |
 | --- | --- | --- |
-| **LightsOn** | Occupancy for listed venues and short outdoor scenes | [LightsOn](https://github.com/ShadowstarIO/LightsOn) |
-| **Starflow** | When the realm changes, your setup follows: zone, duty, party, chat, and more drive settings, commands, mods, and travel. Pre-release. | [Starflow](https://github.com/ShadowstarIO/Starflow) |
+| **LightsOn** | Occupancy for listed venues and short outdoor scenes | [LightsOn](https://github.com/ShadowstarTech/LightsOn) |
+| **Starflow** | When the realm changes, your setup follows: zone, duty, party, chat, and more drive settings, commands, mods, and travel. Pre-release. | [Starflow](https://github.com/ShadowstarTech/Starflow) |
 
 Zips come from each plugin’s GitHub Releases. This file only points at them.
 
@@ -56,7 +56,7 @@ A scheduled Action refreshes `repo.json` from those repos. Run **Sync plugin cat
 
 ### Retired
 
-**AndThen** and **StatusShift** are no longer supported and are no longer listed here. Starflow replaces both and imports their rules. Their repos stay up for reference: [AndThen](https://github.com/ShadowstarIO/AndThen), [StatusShift](https://github.com/ShadowstarIO/StatusShift).
+**AndThen** and **StatusShift** are no longer supported and are no longer listed here. Starflow replaces both and imports their rules. Their repos stay up for reference: [AndThen](https://github.com/XozaShadow/AndThen), [StatusShift](https://github.com/XozaShadow/StatusShift).
 
 ## Umbra
 
@@ -67,5 +67,5 @@ These are toolbar plugins, not Dalamud plugins. In Umbra: **Settings → Plugins
 | **Candybars** | One bar per person. Stack them into a party, target, or raid HUD. | `ShadowstarIO` | `Umbra.Candybars` |
 | **Horizon** | One compass strip: heading, map icons, world markers, weather, and distance. | `ShadowstarIO` | `Umbra.Horizon` |
 
-- [Candybars](https://github.com/ShadowstarIO/Umbra.Candybars)
-- [Horizon](https://github.com/ShadowstarIO/Umbra.Horizon)
+- [Candybars](https://github.com/XozaShadow/Umbra.Candybars)
+- [Horizon](https://github.com/XozaShadow/Umbra.Horizon)
