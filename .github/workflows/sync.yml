@@ -42,9 +42,6 @@ jobs:
                   if not name or name in seen:
                       continue
                   seen.add(name)
-                  # Stay on the testing channel until the install version catches up.
-                  if name == "Starflow" and entry.get("TestingAssemblyVersion") != entry.get("AssemblyVersion"):
-                      entry["IsTestingExclusive"] = True
                   out.append(entry)
           out.sort(key=lambda e: (e.get("Name") or "").lower())
           open("repo.json", "w", encoding="utf-8").write(json.dumps(out, indent=2) + "\n")
