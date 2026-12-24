@@ -60,7 +60,9 @@
       "penumbra",
       "lifestream",
       "housing",
-      "status"
+      "status",
+      "alerts",
+      "moodles"
     ]
   }
 ]
