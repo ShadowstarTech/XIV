@@ -39,7 +39,7 @@ In game: `/xlsettings` → **Experimental** → **Custom Plugin Repositories**, 
 https://raw.githubusercontent.com/ShadowstarTech/XIV/main/repo.json
 ```
 
-Save, then `/xlplugins`. Search **LightsOn** or **Starflow**. Starflow is testing only for now, so turn on testing builds in the plugin installer to see it.
+Save, then `/xlplugins`. Search **LightsOn** or **Starflow**. For the next Starflow early, turn on **Get plugin testing builds** in **Experimental**, then right-click Starflow in the plugin installer and pick **Receive plugin testing versions**.
 
 Do not also add each plugin’s own `repo.json`. Same `InternalName` in two catalogs duplicates in the installer.
 
@@ -48,7 +48,7 @@ The old `XozaShadow/XIV` URL still redirects. Use this one going forward.
 | Plugin | What | Source |
 | --- | --- | --- |
 | **LightsOn** | Occupancy for listed venues and short outdoor scenes | [LightsOn](https://github.com/ShadowstarTech/LightsOn) |
-| **Starflow** | When the realm changes, your setup follows: zone, duty, party, chat, and more drive settings, commands, mods, and travel. Pre-release. | [Starflow](https://github.com/ShadowstarTech/Starflow) |
+| **Starflow** | When the realm changes, your setup follows: zone, duty, party, chat, and more drive settings, commands, mods, and travel. Still in testing. | [Starflow](https://github.com/ShadowstarTech/Starflow) |
 
 Zips come from each plugin’s GitHub Releases. This file only points at them.
 
